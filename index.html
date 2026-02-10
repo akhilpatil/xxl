@@ -11,17 +11,16 @@
 </head>
 <body>
     <div class="container">
-        <header>
-            <h1>Brookfield Properties <br> Art Program</h1>
-            <h2>Bringing our Spaces to Life</h2>
+        <header class="animate-element">
+            <h1>Bringing our Spaces to Life</h1>
         </header>
 
         <main>
             <section class="hero">
-                <div class="hero-image">
+                <div class="hero-image animate-element">
                     <img src="main.png" alt="Main Totems">
                 </div>
-                <div class="hero-content">
+                <div class="hero-content animate-element">
                     <h2>EXPERIENCE ALL FOUR TOTEMS</h2>
 
                     <a href="https://webxr.run/4VRwLpb8yxArb" class="view-button">
@@ -35,7 +34,7 @@
 
             <section class="totems-grid-section">
                 <div class="totems-grid">
-                    <a href="https://webxr.run/YyL8XNG81A6NQ" class="totem-card">
+                    <a href="https://webxr.run/YyL8XNG81A6NQ" class="totem-card animate-element">
                         <img src="img1.png" alt="ZERO" class="card-bg">
                         <div class="card-content">
                             <h3>ZERO</h3>
@@ -46,7 +45,7 @@
                             </div>
                         </div>
                     </a>
-                    <a href="https://webxr.run/6naOGPN2gNaZy" class="totem-card">
+                    <a href="https://webxr.run/6naOGPN2gNaZy" class="totem-card animate-element">
                         <img src="img2.png" alt="ASHNA MALIK" class="card-bg">
                         <div class="card-content">
                             <h3>ASHNA MALIK</h3>
@@ -57,7 +56,7 @@
                             </div>
                         </div>
                     </a>
-                    <a href="https://webxr.run/rDpNDLornVNXQ" class="totem-card">
+                    <a href="https://webxr.run/rDpNDLornVNXQ" class="totem-card animate-element">
                         <img src="img3.png" alt="SHWETA SHARMA" class="card-bg">
                         <div class="card-content">
                             <h3>SHWETA SHARMA</h3>
@@ -68,7 +67,7 @@
                             </div>
                         </div>
                     </a>
-                    <a href="https://webxr.run/vQRpdLXvOwg7e" class="totem-card">
+                    <a href="https://webxr.run/vQRpdLXvOwg7e" class="totem-card animate-element">
                         <img src="img4.png" alt="LEKHA SHASTRY" class="card-bg">
                         <div class="card-content">
                             <h3>LEKHA SHASTRY</h3>
@@ -80,9 +79,22 @@
                         </div>
                     </a>
                 </div>
-                <p class="section-footer">EXPERIENCE EACH TOTEM</p>
+                <p class="section-footer animate-element">EXPERIENCE EACH TOTEM</p>
             </section>
         </main>
     </div>
+
+    <script>
+        // Magical staggered fade-in animation
+        document.addEventListener('DOMContentLoaded', () => {
+            const elements = document.querySelectorAll('.animate-element');
+            
+            elements.forEach((element, index) => {
+                setTimeout(() => {
+                    element.classList.add('animate-in');
+                }, index * 200); // 200ms delay between each element
+            });
+        });
+    </script>
 </body>
 </html>
