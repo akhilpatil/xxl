@@ -42,7 +42,7 @@ header h1 {
     font-family: var(--font-sans);
     font-size: 1.2rem;
     font-weight: 400;
-    color: #999;
+
 
 }
 
@@ -75,13 +75,14 @@ main {
     flex: 1;
 }
 
-.hero-content h2 {
-    font-size: 1.3rem;
-    font-weight: 700;
+ h2 {
+    font-size: 0.8rem;
+    font-weight: 300;
     line-height: 1.1;
     margin-bottom: 12px;
     letter-spacing: -0.01em;
-    text-transform: uppercase;
+    color: #BBB;
+    /* text-transform: uppercase; */
 }
 
 .view-button {
@@ -217,8 +218,8 @@ main {
         max-width: 1000px;
     }
     
-    .hero-content h2 {
-        font-size: 2.5rem;
+     h2 {
+        font-size: 0.6rem;
     }
     
     .view-button {
